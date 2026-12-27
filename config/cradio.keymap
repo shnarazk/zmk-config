@@ -17,14 +17,14 @@
 // Using layer taps on thumbs, having quick tap as well helps w/ repeating space/backspace
 &lt {
     quick-tap-ms = <100>;
-    flavor = "balanced";
-    tapping-term-ms = <270>;
+    flavor = "tap-preferred";
+    tapping-term-ms = <180>;
 };
 
 &mt {
     quick-tap-ms = <100>;
-    flavor = "balanced";
-    tapping-term-ms = <270>;
+    flavor = "tap-preferred";
+    tapping-term-ms = <180>;
 };
 
 / {
