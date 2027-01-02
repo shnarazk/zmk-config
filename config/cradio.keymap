@@ -100,7 +100,7 @@
             bindings = <
                 &kp N1     &kp N2     &kp N3      &kp N4          &kp N5        &kp N6          &kp N7         &kp N8      &kp N9     &kp N0
         &mt LGUI MINUS &mt LALT ESC &mt LCTRL GRAVE &mt LSHFT SQT &kp COMMA     &kp PERIOD      &mt RSHFT DQT  &mt RCTRL HASH &mt RALT DOLLAR &mt RGUI AT
-                &none      &kp LANG1  &none       &kp QMARK       &kp TAB       &kp ENTER       &kp EXCL       &none       &kp LANG2  &none
+                &kp BSPC   &kp LANG1  &none       &kp QMARK       &kp TAB       &kp ENTER       &kp EXCL       &none       &kp LANG2  &kp DEL
                                                   &none           &trans        &mo MED_L       &kp SPACE
             >;
         };
@@ -110,7 +110,7 @@
             bindings = <
                 &kp PIPE   &kp EQUAL   &kp TILDE   &kp PLUS       &kp LT        &kp GT          &kp CARET      &kp AMPS    &kp PRCNT  &kp ASTRK
         &mt LGUI BSLH &mt LALT LBKT &mt LCTRL LBRC &mt LSHFT LPAR &kp SEMI      &kp COLON       &mt RSHFT RPAR &mt RCTRL RBRC &mt RALT RBKT &mt RGUI SLASH
-                &none      &kp HOME    &kp DOWN    &kp UP         &kp TAB       &kp ENTER       &kp LEFT       &kp RIGHT   &kp END    &none
+                &kp BSPC   &kp HOME    &kp DOWN    &kp UP         &kp TAB       &kp ENTER       &kp LEFT       &kp RIGHT   &kp END    &kp DEL
                                                    &kp SPACE      &mo MED_L     &trans          &none
             >;
         };
