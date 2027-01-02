@@ -31,6 +31,18 @@
     combos {
         compatible = "zmk,combos";
 
+        combo_bs {
+            timeout-ms = <70>;
+            key-positions = <22 23>;
+            bindings = <&kp BSPC>;
+            layers = <0 1 2>;
+        };
+        combo_del {
+            timeout-ms = <70>;
+            key-positions = <26 27>;
+            bindings = <&kp DEL>;
+            layers = <0 1 2>;
+        };
         combo_bt0 {
             timeout-ms = <100>;
             key-positions = <0 20>;
@@ -78,8 +90,8 @@
             bindings = <
                 &kp MINUS  &kp Y      &kp O       &kp U          &kp B         &kp V            &kp R          &kp D       &kp W      &kp UNDER
                 &mt LGUI C &mt LALT I &mt LCTRL E &mt LSHFT A    &mt GLOBE G   &mt GLOBE P      &mt RSHFT N    &mt RCTRL T &mt RALT S &mt RGUI M
-                &kp Z      &kp X      &kp J       &kp K          &kp BSPC      &kp TAB          &kp H          &kp L       &kp F      &kp Q
-                                                  &mt LSHFT SPACE &mo NUM_L    &mo SYM_L        &mt RCTRL ENTER
+                &kp Z      &kp X      &kp J       &kp K          &kp TAB       &kp ENTER        &kp H          &kp L       &kp F      &kp Q
+                                                  &kp LSHFT      &mo NUM_L     &mo SYM_L        &kp SPACE
             >;
         };
 
@@ -88,8 +100,8 @@
             bindings = <
                 &kp N1     &kp N2     &kp N3      &kp N4          &kp N5        &kp N6          &kp N7         &kp N8      &kp N9     &kp N0
         &mt LGUI MINUS &mt LALT ESC &mt LCTRL GRAVE &mt LSHFT SQT &kp COMMA     &kp PERIOD      &mt RSHFT DQT  &mt RCTRL HASH &mt RALT DOLLAR &mt RGUI AT
-                &kp SPACE  &kp LANG1  &none       &kp QMARK       &kp BSPC      &kp TAB         &kp EXCL       &none       &kp LANG2  &kp DEL
-                                                  &trans          &trans        &mo MED_L       &kp ENTER
+                &none      &kp LANG1  &none       &kp QMARK       &kp TAB       &kp ENTER       &kp EXCL       &none       &kp LANG2  &none
+                                                  &none           &trans        &mo MED_L       &trans
             >;
         };
 
@@ -98,8 +110,8 @@
             bindings = <
                 &kp PIPE   &kp EQUAL   &kp TILDE   &kp PLUS       &kp LT        &kp GT          &kp CARET      &kp AMPS    &kp PRCNT  &kp ASTRK
         &mt LGUI BSLH &mt LALT LBKT &mt LCTRL LBRC &mt LSHFT LPAR &kp SEMI      &kp COLON       &mt RSHFT RPAR &mt RCTRL RBRC &mt RALT RBKT &mt RGUI SLASH
-                &kp ENTER  &kp HOME    &kp DOWN    &kp UP         &kp BSPC      &kp TAB         &kp LEFT       &kp RIGHT   &kp END    &kp DEL
-                                                   &kp SPACE      &mo MED_L     &trans          &trans
+                &none      &kp HOME    &kp DOWN    &kp UP         &kp TAB       &kp ENTER       &kp LEFT       &kp RIGHT   &kp END    &none
+                                                   &kp SPACE      &mo MED_L     &trans          &none
             >;
         };
 
